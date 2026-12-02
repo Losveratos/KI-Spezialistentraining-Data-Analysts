@@ -33,7 +33,8 @@ Eine Aufgabe pro Prompt. Wiederkehrende Regeln einmal als Datei im **Copilot Not
 |---|---|---|
 | Code erklären, formatieren, verbessern (DAX, M, SQL, TMDL) | Microsoft 365 Copilot Chat oder Notebook | Microsoft-365-Copilot-Zugang mit Unternehmenskonto |
 | Wiederkehrende Arbeit mit festen Regeln | Copilot Notebook mit Kontextdateien | Notebooks freigeschaltet |
-| Daten rechnen: Profil, Korrelation, Plausibilität | Analyst-Agent oder Copilot in Excel | Microsoft-365-Copilot-Lizenz |
+| Einen Prompt schärfen | Prompt Coach (Agent) | in der Regel für alle verfügbar |
+| Daten rechnen: Profil, Korrelation, Plausibilität | Analyst (Agent) oder Copilot in Excel | Microsoft-365-Copilot-Lizenz |
 | DAX-Abfragen direkt am Modell, Berichtszusammenfassung | Copilot in Power BI | Arbeitsbereich auf bezahlter Fabric-Kapazität (ab F2) oder Premium (ab P1), Freigabe durch den Admin. **Testkapazitäten reichen nicht** – außer Ihnen ist eine Fabric-Copilot-Kapazität zugewiesen. |
 
 Kein Zugang zu Copilot in Power BI? Jede Aufgabe aus diesem Training geht auch mit Microsoft 365 Copilot und eingefügtem Kontext.
@@ -139,7 +140,8 @@ Vollständig: [L05 Checkliste Berichtsveröffentlichung](leitfaeden/L05_Checklis
 | Korrelationen finden und bewerten | [M2-06](prompts/modul2/M2-06_Korrelationen-finden.md) · [M2-07](prompts/modul2/M2-07_Korrelationen-bewerten.md) |
 | Maßnahmen prüfen und kommentieren | [M2-08](prompts/modul2/M2-08_Massnahmentracking-Konsistenzcheck.md) · [M2-09](prompts/modul2/M2-09_Massnahmen-Statuskommentar-und-Wirkung.md) |
 | das richtige Copilot-Werkzeug wählen, ein Notizbuch einrichten | [M3-01](prompts/modul3/M3-01_Chat-Notizbuch-oder-Agent.md) · [M3-02](prompts/modul3/M3-02_Notizbuch-fuer-Datenanalyse-einrichten.md) |
-| mit Researcher recherchieren, mit Analyst rechnen | [M3-03](prompts/modul3/M3-03_Researcher-Recherche-mit-Quellen.md) · [M3-04](prompts/modul3/M3-04_Analyst-Datenanalyse-nachvollziehbar.md) |
+| einen Prompt vom Prompt Coach verbessern lassen | [M3-11](prompts/modul3/M3-11_Prompt-Coach-Analyseprompt-verbessern.md) |
+| mit dem Recherche-Agenten (Researcher) recherchieren, mit dem Analysten rechnen | [M3-03](prompts/modul3/M3-03_Researcher-Recherche-mit-Quellen.md) · [M3-04](prompts/modul3/M3-04_Analyst-Datenanalyse-nachvollziehbar.md) |
 | in Excel analysieren und gegen Regeln prüfen | [M3-05](prompts/modul3/M3-05_Excel-strukturierte-Analyse.md) · [M3-06](prompts/modul3/M3-06_Excel-Validierung-Regelkatalog.md) · [M3-07](prompts/modul3/M3-07_Excel-Pruefspalten-und-Formeln.md) |
 | einen Bericht oder Foliensatz gegen seine Quelle prüfen | [M3-08](prompts/modul3/M3-08_Office-Dateien-gegeneinander-pruefen.md) |
 | aus Excel-Daten Folien machen und prüfen | [M3-09](prompts/modul3/M3-09_Excel-zu-PowerPoint.md) · [M3-10](prompts/modul3/M3-10_PowerPoint-pruefen-und-nachschaerfen.md) |

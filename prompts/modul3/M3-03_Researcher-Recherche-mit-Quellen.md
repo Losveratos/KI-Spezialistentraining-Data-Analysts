@@ -1,12 +1,13 @@
-# M3-03 · Researcher – Recherche mit Quellenpflicht
+# M3-03 · Recherche-Agent (Researcher) – Recherche mit Quellenpflicht
 
 | Modul | Werkzeug | Übung | Dauer |
 |---|---|---|---|
-| 3 | Researcher* (Copilot Chat › Tools), Rückfallweg: Copilot Chat mit Websuche | Ü3.2 | 10 min + Laufzeit |
+| 3 | Recherche-Agent (Researcher)* (Copilot Chat › Tools), Rückfallweg: Copilot Chat mit Websuche | Ü3.2 (Variante B) | 10 min + Laufzeit |
 
-\* Researcher ist ein von Microsoft bereitgestellter Agent in Copilot Chat (unter *Tools* bzw. *Agents*), Teil der
-Microsoft-365-Copilot-Lizenz. Er recherchiert mehrstufig im Web und – sofern nicht eingeschränkt – in Ihren
-Arbeitsdaten und liefert einen Bericht mit Quellenangaben. Ohne Researcher: gleichen Prompt im normalen Chat stellen.
+\* Der Recherche-Agent (englisch Researcher) ist ein von Microsoft bereitgestellter Agent in Copilot Chat (unter
+*Tools* bzw. *Agents*) – nur mit Microsoft-365-Copilot-Lizenz. Er recherchiert mehrstufig im Web und – sofern nicht
+eingeschränkt – in Ihren Arbeitsdaten und liefert einen Bericht mit Quellenangaben. Ohne Researcher: gleichen Prompt
+im normalen Chat stellen.
 
 ## Wofür
 Fachliche Fragen rund um die Datenanalyse – „Wie prüft man …?“, „Was sagt die Microsoft-Dokumentation zu …?“,

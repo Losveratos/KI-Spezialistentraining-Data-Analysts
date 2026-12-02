@@ -1,5 +1,7 @@
 # KI-Spezialistentraining für Data Analysts
 
+Zuerst lesen: [Orientierung – Ablauf und Schwerpunkte](Orientierung.md) · [Was KI kann – und was nicht](leitfaeden/L00_Was-KI-kann-und-was-nicht.md)
+
 **Termin 1 (vor Ort)**
 **Modul 1:** Metadatengetriebene BI-Entwicklung mit KI (Schwerpunkt TMDL)
 **Modul 2:** KPI-Analysen mit KI
@@ -22,7 +24,7 @@ auf Ihre eigenen Modelle und Berichte übertragen können.
 | [prompts/modul2/](prompts/modul2/) | Prompts für Datenprüfung, Kommentare, Korrelationen, Maßnahmentracking |
 | [prompts/modul3/](prompts/modul3/) | Prompts für Chat, Notizbuch und Agenten, Analyse und Validierung in Excel, Dateien gegeneinander prüfen, Excel zu PowerPoint |
 | [leitfaeden/](leitfaeden/README.md) | Leitfäden zum Nachschlagen: Power Query, DAX, TMDL, Dokumentation aus TMDL, Checkliste Berichtsveröffentlichung |
-| [uebungen/](uebungen/) | Übungsaufgaben je Modul (Lösungen besprechen wir im Training) |
+| [uebungen/](uebungen/) | Übungsaufgaben je Modul (Lösungen besprechen wir im Training) und die Einordnung je Block: Theorie vor der Übung für [Modul 1](uebungen/Modul1_Einordnung.md), [Modul 2](uebungen/Modul2_Einordnung.md), [Modul 3](uebungen/Modul3_Einordnung.md) |
 | [uebungsdaten/modell/](uebungsdaten/modell/README.md) | Übungsmodell „DBS Produktionscontrolling“ (Power-BI-Projekt) |
 | [uebungsdaten/modul1/](uebungsdaten/modul1/) | Code-Beispiele für die Übungen (Power Query, SQL, Fehlerfälle, DAX-Abfragen) |
 | [uebungsdaten/excel-chaos/](uebungsdaten/excel-chaos/README.md) | Fünf typische „gewachsene“ Excel- und CSV-Dateien, aus denen Copilot Power-Query-Abfragen bauen soll – mit Zielschema und Kontrollwerten |

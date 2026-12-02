@@ -2,9 +2,9 @@
 
 | Modul | Werkzeug | Übung | Dauer |
 |---|---|---|---|
-| 3 | Analyst* (Copilot Chat › Tools) mit Dateianhang, Rückfallweg: Copilot Chat mit Dateianhang | Ü3.2 | 15 min |
+| 3 | Analyst* (Copilot Chat › Tools) mit Dateianhang, Rückfallweg: Copilot Chat mit Dateianhang | Ü3.2 (Variante B) | 15 min |
 
-\* Analyst ist ein von Microsoft bereitgestellter Agent in Copilot Chat (unter *Tools* bzw. *Agents*), Teil der
+\* Analyst ist ein von Microsoft bereitgestellter Agent in Copilot Chat (unter *Tools* bzw. *Agents*) – nur mit
 Microsoft-365-Copilot-Lizenz. Er kann Python ausführen und zeigt seine Analyseschritte. Ohne Lizenz/Freigabe:
 gleichen Prompt im normalen Copilot Chat mit angehängter Datei verwenden und Rechenweg ausdrücklich verlangen.
 

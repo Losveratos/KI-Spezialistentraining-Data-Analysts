@@ -4,6 +4,10 @@ Alle Übungen arbeiten mit den Dateien in `uebungsdaten/modul3/` (Beschreibung d
 [README](../uebungsdaten/modul3/README.md)). Die Prompts stehen in `prompts/modul3/`, die Kontextdateien in
 `prompts/kontext/`. Die Lösungen besprechen wir gemeinsam im Training.
 
+> **Erst einordnen, dann üben:** Die Theorie zu jeder Übung – was Einzelchat, Notizbuch und Agent unterscheidet,
+> welche Agenten üblich sind, warum ein Regelkatalog besser prüft – steht in
+> [Modul 3 · Einordnung](Modul3_Einordnung.md). Lesen Sie vor jeder Übung den zugehörigen Abschnitt (2–3 Minuten).
+
 > **Datenschutz (gilt für alle Übungen):** Nur im freigegebenen Unternehmens-Copilot arbeiten (Anmeldung mit
 > Unternehmenskonto). Keine personenbezogenen Daten einfügen oder anhängen. Die Übungsdaten sind fiktiv.
 
@@ -14,8 +18,8 @@ Alle Übungen arbeiten mit den Dateien in `uebungsdaten/modul3/` (Beschreibung d
 
 | Übung | Thema | Prompt | Datei | Zeit |
 |---|---|---|---|---|
-| Ü3.1 | Chat, Notizbuch oder Agent? Bestandsaufnahme und Notizbuch einrichten | M3-01, M3-02 | Kontextdateien | 12 min |
-| Ü3.2 | Agenten im Einsatz: Researcher und Analyst | M3-03, M3-04 | `Kennzahlen_Okt-2026.xlsx` | 12 min |
+| Ü3.1 | Chat, Notizbuch oder Agent? Bestandsaufnahme und direkter Vergleich Einzelchat ↔ Agent | M3-01, M3-02 | keine (Zusatz: Kontextdateien) | 12 min |
+| Ü3.2 | Agenten im Einsatz – Variante A für alle: Prompt Coach · Variante B mit Lizenz: Analyst und Recherche-Agent | A: M3-11 · B: M3-03, M3-04 | `Kennzahlen_Okt-2026.xlsx` | 12 min |
 | Ü3.3 | Excel: strukturierte Analyse | M3-05 | `Kennzahlen_Okt-2026.xlsx` | 12 min |
 | Ü3.4 | Excel: Validierung gegen einen Regelkatalog | M3-06, M3-07 | `Leistungsnachweise_Export_Okt-2026.xlsx` | 18 min |
 | Ü3.5 | Office-Dateien gegeneinander prüfen | M3-08 | `Monatsbericht_Okt-2026_Entwurf.pptx`, `Kennzahlen_Okt-2026.xlsx` | 12 min |
@@ -26,36 +30,71 @@ Alle Übungen arbeiten mit den Dateien in `uebungsdaten/modul3/` (Beschreibung d
 
 ## Ü3.1 · Chat, Notizbuch oder Agent? (12 min)
 
-**Ziel:** Sie wissen, welche Copilot-Funktionen Ihnen zur Verfügung stehen, und richten ein Notizbuch ein, das Sie
-für den Rest des Moduls nutzen.
+**Ziel:** Sie wissen, welche Copilot-Funktionen und Agenten Ihnen zur Verfügung stehen, und haben am eigenen
+Bildschirm gesehen, worin sich Einzelchat und Agent unterscheiden.
+
+**Vorher lesen:** [Einordnung](Modul3_Einordnung.md), Abschnitte A und B.
 
 **Schritte**
-1. Bestandsaufnahme: Öffnen Sie Microsoft 365 Copilot. Welche Bereiche sehen Sie (Chat, Notizbücher, Agenten)?
-   Welche Agenten sind aufgeführt? Notieren Sie die Namen im Chat des Trainings.
-2. Entscheidungshilfe aus **M3-01** lesen: Für welche Ihrer wiederkehrenden Aufgaben passt welche Funktion?
-   Nennen Sie je ein eigenes Beispiel für Einzelchat, Notizbuch und Agent.
-3. Notizbuch „Kennzahlen Oktober 2026“ nach **M3-02** anlegen. Als Referenzen hinzufügen:
-   `K04_Kommentar-Leitfaden-KPI.md`, `K05_Kennzahlen-Glossar.md` und `Kennzahlen_Okt-2026.xlsx`.
-4. Testfrage im Notizbuch: „Welche Region weicht im Oktober am stärksten vom Plan ab? Nenne Wert und Quelle.“
-5. Dieselbe Frage in einem neuen Einzelchat **ohne** Anhang stellen. Was ist der Unterschied?
+1. **Bestandsaufnahme** nach **M3-01**: Öffnen Sie Microsoft 365 Copilot. Welche Bereiche sehen Sie (Chat,
+   Notizbücher, Agents)? Unter *Agents* › *Alle Agents* bzw. *Weitere Agents*: Welche Agenten sind aufgeführt?
+   Notieren Sie die Namen im Chat des Trainings.
+2. **Einen Agenten hinzufügen und anpinnen** (Vorschlag: Prompt Coach, sonst Idea Coach). Fragen Sie ihn:
+   „Was kannst du? Und was kannst du nicht?“
+3. **Direkter Vergleich:** Senden Sie den Satz aus **M3-01** („Direkter Vergleich“) wortgleich (a) in einem neuen
+   Einzelchat und (b) im hinzugefügten Agenten. Notieren Sie: Wer stellt Rückfragen? Wer führt Sie durch Schritte?
+   Wer bleibt bei einem Zweck?
+4. **Einordnen** mit den drei Fragen der Entscheidungshilfe (Einordnung, Abschnitt A): Nennen Sie je eine eigene
+   wiederkehrende Aufgabe für Einzelchat, Notizbuch und Agent.
+5. **Zusatz, wenn Zeit bleibt (sonst nach dem Termin):** Notizbuch „Kennzahlen Oktober 2026“ nach **M3-02** anlegen,
+   als Referenzen `K04_Kommentar-Leitfaden-KPI.md`, `K05_Kennzahlen-Glossar.md` und `Kennzahlen_Okt-2026.xlsx`.
+   Testfrage im Notizbuch und danach in einem neuen Einzelchat **ohne** Anhang: „Welche Region weicht im Oktober am
+   stärksten vom Plan ab? Nenne Wert und Quelle.“ Was ist der Unterschied?
 
-**Erwartetes Ergebnis:** Eine Liste Ihrer verfügbaren Agenten, ein Notizbuch mit drei Referenzen und eine Antwort
-mit Quellenangabe – im Einzelchat ohne Anhang dagegen eine Rückfrage oder eine erfundene Antwort.
+**Erwartetes Ergebnis:** Eine Liste Ihrer verfügbaren Agenten, ein hinzugefügter und angepinnter Agent, drei
+Beobachtungen zum Unterschied zwischen Einzelchat und Agent und je ein eigenes Beispiel für die drei Werkzeuge.
 
-**Ohne Notizbücher:** Neuer Einzelchat, die drei Dateien anhängen, dann Schritt 4.
+**Nur mit dem normalen Copilot-Chat** (kein Agent sichtbar oder Hinzufügen gesperrt): Schritt 3 mit zwei
+Einzelchats – einmal nur der Satz, einmal mit dem vorangestellten Prompt „Verhalten im Einzelchat selbst festlegen“
+aus M3-01 (Nachschärfen). Der Unterschied zeigt, was ein Agent im Kern ist: vorab festgelegtes Verhalten.
+**Ohne Notizbücher:** für den Zusatz einen neuen Einzelchat mit den drei Dateien als Anhang verwenden.
 
-## Ü3.2 · Agenten im Einsatz: Researcher und Analyst (12 min)
+## Ü3.2 · Agenten im Einsatz – zwei Varianten (12 min)
 
-**Ziel:** Sie erleben den Unterschied zwischen „recherchieren mit Quellen“ und „rechnen mit nachvollziehbaren Schritten“.
+**Ziel:** Sie setzen einen Agenten für die Aufgabe ein, für die er gebaut ist, prüfen sein Ergebnis und sehen im
+Vergleich mit dem Einzelchat, was der Agent Ihnen abnimmt. Wählen Sie die Variante, die zu Ihrem Zugang passt:
+Variante A funktioniert typischerweise für alle, Variante B braucht die Microsoft-365-Copilot-Lizenz.
+
+**Vorher lesen:** [Einordnung](Modul3_Einordnung.md), Abschnitt C.
+
+### Variante A · Für alle: Prompt Coach verbessert Ihren Analyse-Prompt
 
 **Schritte**
-1. **Researcher** mit Prompt **M3-03**: Lassen Sie recherchieren, wie man Monatsdaten vor einer Kommentierung auf
-   Plausibilität prüft (Methoden, typische Prüfregeln). Beantworten Sie die Rückfragen des Agenten knapp.
-   Der Agent arbeitet einige Minuten – starten Sie ihn und machen Sie mit Schritt 2 weiter.
+1. Prompt Coach öffnen (aus Ü3.1) und daneben einen **neuen** Einzelchat ohne Agent.
+2. Prompt **M3-11**, Schritt 1: denselben Auftrag „Verbessere diesen Prompt …“ mit einem eigenen Analyse-Prompt
+   wortgleich in beide Fenster senden. Vergleichen Sie das Verhalten, bevor Sie weiterschreiben.
+3. Die Rückfragen des Prompt Coach beantworten – mit den echten Blatt- und Spaltennamen aus
+   `Kennzahlen_Okt-2026.xlsx`.
+4. Die verbesserte Fassung gegen die sechs Bausteine aus den Prompting-Grundregeln legen (M3-11, Schritt 3).
+   Welche Bausteine fehlen? Ergänzen Sie sie.
+5. Test: den verbesserten Prompt in einem neuen Einzelchat mit angehängter Datei ausführen und eine Zahl des
+   Ergebnisses in der Excel-Datei nachprüfen.
+
+**Erwartetes Ergebnis:** Ein verbesserter Analyse-Prompt mit allen sechs Bausteinen, Ihre Notiz zum Unterschied
+zwischen Agent und Einzelchat bei wortgleichem Auftrag und ein geprüftes Testergebnis.
+
+**Ohne Prompt Coach:** der Ausweichweg aus M3-11 – Sie schreiben die Coach-Anweisung selbst in einen Einzelchat.
+
+### Variante B · Mit Lizenz: Analyst und Recherche-Agent (Researcher)
+
+**Schritte**
+1. **Recherche-Agent (Researcher)** mit Prompt **M3-03**: Lassen Sie recherchieren, wie man Monatsdaten vor einer
+   Kommentierung auf Plausibilität prüft (Methoden, typische Prüfregeln). Beantworten Sie die Rückfragen des
+   Agenten knapp. Der Agent arbeitet einige Minuten – starten Sie ihn und machen Sie mit Schritt 2 weiter.
 2. **Analyst** mit Prompt **M3-04** und `Kennzahlen_Okt-2026.xlsx`: Abweichung je Region zum Plan und zum Vorjahr,
    Rangfolge, auffällige Regionen. Lassen Sie sich die Rechenschritte zeigen.
 3. Prüfen Sie zwei Zahlen des Analysten direkt in der Excel-Datei nach.
-4. Zurück zum Researcher: Sind die Quellen angegeben? Öffnen Sie eine davon. Passt die Aussage zur Quelle?
+4. Zurück zum Recherche-Agenten: Sind die Quellen angegeben? Öffnen Sie eine davon. Passt die Aussage zur Quelle?
 
 **Erwartetes Ergebnis:** Eine Ergebnistabelle des Analysten mit nachvollziehbarer Rechnung und ein Recherchebericht
 mit Quellen – plus Ihre Einschätzung, wofür Sie welchen Agenten im Alltag einsetzen würden.

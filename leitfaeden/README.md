@@ -5,6 +5,7 @@ Checkliste – und wie Microsoft 365 Copilot bei jeder Aufgabe hilft, mit kopier
 
 | Leitfaden | Inhalt |
 |---|---|
+| [L00 · Was KI kann – und was nicht](L00_Was-KI-kann-und-was-nicht.md) | Einordnung zum Einstieg: echte Anwendungsfälle für Copilot, was oft fälschlich dazugezählt wird, Beispiel „100 PDFs“, drei Prüffragen |
 | [L01 · Power Query](L01_Power-Query.md) | Query Folding, Typen und Kultur, Parameter, Fehlerbehandlung, Abfragen mit Copilot erklären, schreiben, verbessern |
 | [L02 · DAX](L02_DAX.md) | Filterkontext, CALCULATE, VAR, Zeitintelligenz, Muster und Anti-Patterns, Testen in der DAX-Abfrageansicht, erfundene Funktionen erkennen |
 | [L03 · TMDL](L03_TMDL.md) | Das Modell als Text: TMDL-Ansicht, PBIP und Git, Massenänderungen mit Copilot, sicher zurückschreiben |

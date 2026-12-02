@@ -57,9 +57,9 @@ Code in der DAX-Abfrageansicht testen, Zahlen gegen den Bericht abgleichen.
 | Code formatieren, erklären, optimieren | M365 Copilot Chat (Code einfügen) | Copilot in der DAX-Abfrageansicht*, falls verfügbar |
 | Wiederkehrende Arbeit mit festen Regeln | **Copilot Notebook** mit Kontextdateien aus `kontext/` | Chat + Kontextdatei jedes Mal anhängen |
 | Daten analysieren, Kommentare, Korrelationen | Copilot in Excel oder Analyst-Agent* (rechnet tatsächlich) | Chat mit eingefügter Tabelle (nur für kleine Tabellen) |
-| Recherche (Microsoft-Doku, Best Practices) | Researcher-Agent* | Chat mit Websuche |
+| Recherche (Microsoft-Doku, Best Practices) | Recherche-Agent (Researcher)* | Chat mit Websuche |
 
-\* Analyst und Researcher: mit Microsoft-365-Copilot-Lizenz, sofern der Admin sie nicht gesperrt hat. Copilot in der
+\* Analyst und Recherche-Agent (Researcher): mit Microsoft-365-Copilot-Lizenz, sofern der Admin sie nicht gesperrt hat. Copilot in der
 DAX-Abfrageansicht (Vorschau): nur mit Arbeitsbereich auf bezahlter Fabric-Kapazität (F2+) oder Premium-Kapazität (P1+) bzw.
 einer Fabric Copilot capacity – Testkapazität (Trial) und Premium-Einzelbenutzer (PPU) reichen nicht.
 
